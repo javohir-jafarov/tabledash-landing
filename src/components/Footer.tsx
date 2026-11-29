@@ -64,7 +64,7 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a href="#get-started" className="hover:text-orange-600">
+                <a href="https://table-tide-ordering.lovable.app/login" className="hover:text-orange-600">
                   Get Started
                 </a>
               </li>

@@ -1,5 +1,4 @@
 import { FeaturesSection } from './components/FeaturesSection'
-import { FinalCtaSection } from './components/FinalCtaSection'
 import { Footer } from './components/Footer'
 import { HeroSection } from './components/HeroSection'
 import { HowItWorksSection } from './components/HowItWorksSection'
@@ -25,7 +24,6 @@ export function App() {
         <FeaturesSection />
         <HowItWorksSection />
         <ProductShowcaseSection />
-        <FinalCtaSection />
       </main>
 
       <Footer />

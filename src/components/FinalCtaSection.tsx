@@ -153,13 +153,13 @@ export function FinalCtaSection() {
                         </select>
                       </div>
 
-                      <button
-                        type="submit"
+                      <a
+                        href="https://table-tide-ordering.lovable.app/login"
                         className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-orange-500 px-5 py-3 text-sm font-semibold text-white shadow-xs transition-all hover:bg-orange-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-2 cursor-pointer"
                       >
                         Get Started
                         <ArrowRight className="h-4 w-4" />
-                      </button>
+                      </a>
                     </form>
                   )}
                 </div>

@@ -57,7 +57,7 @@ export function Navbar() {
             See How It Works
           </a>
           <a
-            href="#get-started"
+            href="https://table-tide-ordering.lovable.app/login"
             className="inline-flex items-center gap-1.5 rounded-xl bg-orange-500 px-4 py-2 text-sm font-semibold text-white shadow-xs transition-all hover:bg-orange-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-2"
           >
             Get Started
@@ -92,7 +92,7 @@ export function Navbar() {
           </nav>
           <div className="mt-4 flex flex-col gap-2 border-t border-zinc-100 pt-4">
             <a
-              href="#get-started"
+              href="https://table-tide-ordering.lovable.app/login"
               onClick={() => setMobileOpen(false)}
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-orange-500 px-4 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-orange-600"
             >
